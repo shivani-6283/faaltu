@@ -2,6 +2,8 @@
 
 ## 📊 Key Findings & Business Insights
 
+---
+
 ### 1. Monthly Sales, Orders & Quantity Performance
 
 **Overall Performance**
