@@ -5,24 +5,24 @@
 
 ### 1. Monthly Sales, Orders & Quantity Performance
 
-• **Key Findings**
+**Key Findings**
 
-○ **Overall Performance:**
+- **Overall Performance:**
 
-- **Total Sales:** 709,620.09
-- **Total Orders:** 149,081
-- **Quantity Sold:** 214,425 items
+• **Total Sales:** 709,620.09
+• **Total Orders:** 149,081
+• **Quantity Sold:** 214,425 items
 
-○ **Highest Monthly Performance:** June recorded the highest sales (**127,124.67**), orders (**26,224**), and quantity sold (**37,876**).
+- **Highest Monthly Performance:** June recorded the highest sales (**127,124.67**), orders (**26,224**), and quantity sold (**37,876**).
 
-○ **Month-over-Month Trends:**
+- **Month-over-Month Trends:**
 
-- **February:** All three KPIs declined. Sales, orders, and quantity sold declined by 9.8%, 10.1%, and 10.6%, respectively.
-- **March:** Strong recovery across all three metrics, increasing by 12.9%, 11.9%, and 13.2%.
-- **April:** Another decline across all three KPIs.
-- **May–June:** Consistent growth across all three metrics.
+• **February:** All three KPIs declined. Sales, orders, and quantity sold declined by 9.8%, 10.1%, and 10.6%, respectively.
+• **March:** Strong recovery across all three metrics, increasing by 12.9%, 11.9%, and 13.2%.
+• **April:** Another decline across all three KPIs.
+• **May–June:** Consistent growth across all three metrics.
 
-• **Business Insight**
+**Business Insight**
 
 The business generated strong cumulative results, with June leading across all three KPIs. Despite temporary declines in February and April, the overall trend showed recovery and positive momentum.
 
