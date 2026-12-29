@@ -6,7 +6,7 @@
 
 **Key Findings**
 
-- **Overall Performance:**\
+- **Overall Performance:**
 
   • **Total Sales:** 709,620.09\
   • **Total Orders:** 149,081\
@@ -14,14 +14,14 @@
   
 - **Highest Monthly Performance:** June recorded the highest sales (**127,124.67**), orders (**26,224**), and quantity sold (**37,876**).
 
-- **Month-over-Month Trends:**\
+- **Month-over-Month Trends:**
 
   • **February:** All three KPIs declined. Sales, orders, and quantity sold declined by 9.8%, 10.1%, and 10.6%, respectively.\
   • **March:** Strong recovery across all three metrics, increasing by 12.9%, 11.9%, and 13.2%.\
   • **April:** Another decline across all three KPIs.\
   • **May–June:** Consistent growth across all three metrics.
 
-**Business Insight**
+**💡 Business Insight**
 
 The business generated strong cumulative results, with June leading across all three KPIs. Despite temporary declines in February and April, the overall trend showed recovery and positive momentum.
 
@@ -37,7 +37,7 @@ The business generated strong cumulative results, with June leading across all t
 
 - **Purchasing Trends:** Sales were consistently higher on weekdays than weekends across all six months.
 
-**Business Insight**
+**💡 Business Insight**
 
 Weekdays remain the primary revenue driver, generating nearly twice the sales of weekends. The business could consider focusing marketing campaigns and promotional offers on weekends to improve weekend sales performance.
 
@@ -55,7 +55,7 @@ Weekdays remain the primary revenue driver, generating nearly twice the sales of
   • **Hell's Kitchen:** Experienced the sharpest decline of **13.2% in February**, but recovered strongly with **14.1% growth in March**.\
   • **Lower Manhattan:** Recorded its highest decline of **10.2% in April**, followed by consecutive growth in May (**7.9%**) and June (**7.6%**).
 
-**Business Insight**
+**💡 Business Insight**
 
 Hell's Kitchen leads in overall sales despite experiencing the sharpest monthly decline. All three locations showed recovery in subsequent months, indicating fluctuating sales patterns rather than a sustained downward trend.
 
@@ -69,7 +69,7 @@ Hell's Kitchen leads in overall sales despite experiencing the sharpest monthly 
   
 - **Top-Selling Products:** **Barista Espresso** was the highest revenue-generating product, peaking at **16.40K in June**, followed by Brewed Chai Tea, Hot Chocolate, and Gourmet Brewed Coffee.
 
-**Business Insight**
+**💡 Business Insight**
 
 Coffee remains the primary revenue-driving category, with Barista Espresso leading individual product sales. Their consistent performance across all six months highlights strong customer demand for these offerings.
 
@@ -85,7 +85,7 @@ Coffee remains the primary revenue-driving category, with Barista Espresso leadi
 
 - **Daily Variations:** Sales fluctuated throughout the six months, with above- and below-average days occurring across each month.
 
-**Business Insight**
+**💡 Business Insight**
 
 Sales peaks and dips highlight variations in daily demand, providing opportunities to improve performance on weaker days and maximize revenue during stronger periods.
 
@@ -99,12 +99,9 @@ Sales peaks and dips highlight variations in daily demand, providing opportuniti
   
 - **Highest Sales by Hour:** Sales peaked at **10 AM**, generating **90.30K**, followed by 9 AM (**86.68K**) and 8 AM (**84.10K**). Sales were considerably lower during the evening, with 8 PM recording the lowest sales.
 
-**Business Insight**
+**💡 Business Insight**
 
 Sales activity is strongest during weekends and morning hours, particularly between **8 AM and 10 AM**. Management can prioritize staffing and operational resources during these peak periods to improve customer service and manage demand efficiently.
 
 ---
 
-
-
-Make main subheadings plain textRemove numbering from main subheadings
